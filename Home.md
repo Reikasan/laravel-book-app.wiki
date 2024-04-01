@@ -12,13 +12,15 @@ Here I show the instruction of this Application.
 - SASS
 
 # Progress
-- [x] Create Welcome Page
-- [x] Create Database
-- [x] Create factories and Seeder
-- [x] Add Models
-- [x] Add Guest-login and logout function
-- [x] Fetch book data from Google Book API
-- [x] Show Fetched book data
-- [x] Show Review data on Index page
+- [x] Add save draft function for reviews 🆕
+- [x] index/show/store Review function
+- [x] Add/Remove Wishlist function
 - [x] Separate reviews by month and year
-- [x] Add/Remove Wishlist function 🆕
+- [x] Show Review data on Index page
+- [x] Show Fetched book data
+- [x] Fetch book data from Google Book API
+- [x] Add Guest-login and logout function
+- [x] Add Models
+- [x] Create factories and Seeder
+- [x] Create Database
+- [x] Create Welcome Page
